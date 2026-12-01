@@ -19,5 +19,6 @@
     "lint:frontend": "npm run lint --workspace frontend"
   },
   "author": "",
-  "license": "MIT"
+  "license": "MIT",
+  "overrides": {}
 }
